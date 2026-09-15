@@ -1,0 +1,44 @@
+body{
+font-family:Arial;
+background:#f5f7fb;
+padding:20px;
+}
+
+.summary span{
+background:white;
+padding:8px 15px;
+border-radius:20px;
+margin-right:15px;
+box-shadow:0 0 5px #ccc;
+}
+
+.rooms{
+margin-top:20px;
+display:grid;
+grid-template-columns:repeat(5,1fr); /* 5x5 = 25 */
+gap:15px;
+}
+
+.room{
+background:white;
+padding:10px;
+border-radius:8px;
+box-shadow:0 0 5px #ccc;
+text-align:center;
+}
+
+.beds{
+margin-top:8px;
+}
+
+.bed{
+width:25px;
+height:25px;
+display:inline-block;
+margin:3px;
+border-radius:4px;
+}
+
+.green{background:#16a34a;}
+.red{background:#ef4444;}
+.yellow{background:#f59e0b;}

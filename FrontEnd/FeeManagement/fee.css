@@ -1,0 +1,192 @@
+body{
+    background:#edf5ff;
+    font-family:"Segoe UI", sans-serif;
+    color:#222;   /* IMPORTANT */
+}
+
+/* Title */
+h3,h5{
+    color:#1f2d3d;
+    font-weight:600;
+}
+
+/* Cards */
+.box{
+    background:#ffffff;
+    border-radius:15px;
+    padding:25px;
+    border:1px solid #dbe9ff;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+/* Inputs */
+.form-control{
+    border-radius:10px;
+    border:1px solid #cfe0ff;
+    color:#222;
+}
+
+.form-control::placeholder{
+    color:#888;
+}
+
+.form-control:focus{
+    box-shadow:none;
+    border-color:#4da3ff;
+}
+
+/* Buttons */
+.btn-primary{
+    background:#4da3ff;
+    border:none;
+    border-radius:10px;
+    font-weight:500;
+}
+
+.btn-success{
+    background:#00b894;
+    border:none;
+    border-radius:10px;
+    font-weight:500;
+}
+
+/* Student Details */
+.box .col-md-4{
+    background:#f5f9ff;
+    padding:10px;
+    border-radius:8px;
+    color:#222;
+}
+
+.box strong{
+    color:#4da3ff;
+}
+
+/* Labels */
+.form-label{
+    color:#333;
+    font-weight:500;
+}
+
+/* Success Alert */
+.alert-success{
+    background:#e6fff6;
+    border:none;
+    border-radius:10px;
+    color:#008060;
+    text-align:center;
+    font-weight:500;
+}
+
+/* Hover */
+.box:hover{
+    transform:translateY(-2px);
+    transition:.3s;
+}
+
+/* Mobile */
+@media(max-width:768px){
+    .box .col-md-4{
+        margin-bottom:10px;
+    }
+}
+.alert-success{
+    display:none;
+}
+
+/* RECEIPT CARD */
+
+#receiptCard {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 2px dashed #0d6efd;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+/* Receipt title */
+#receiptCard h5 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+/* Receipt rows */
+#receiptCard p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+/* Highlight values */
+#receiptCard span {
+    font-weight: 600;
+}
+
+/* Buttons */
+#receiptCard button {
+    margin-top: 15px;
+}
+
+/* PRINT MODE */
+@media print {
+
+    body * {
+        visibility: hidden;
+    }
+
+    #receiptCard, #receiptCard * {
+        visibility: visible;
+    }
+
+    #receiptCard {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        border: none;
+        box-shadow: none;
+    }
+}
+#receiptCard {
+    background: white !important;
+    color: black;
+}
+
+#receiptCard img {
+    display:block;
+    margin:auto;
+}
+
+.receipt-container{
+    background:white;
+    padding:30px;
+    max-width:700px;
+    margin:auto;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.receipt-header{
+    background:#1e3c72;
+    color:white;
+    padding:20px;
+    border-radius:8px;
+}
+
+.receipt-header h4{
+    margin:0;
+}
+
+.no-print{
+    margin-top:20px;
+}
+
+@media print{
+    .no-print{
+        display:none;
+    }
+}

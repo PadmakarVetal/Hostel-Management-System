@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TechRel Hostel | Login</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="LoginPages.css">
+</head>
+<body>
+
+<div class="login-wrapper">
+
+    <div class="login-card">
+
+        <!-- Logo -->
+        <div class="logo-container">
+            <img src="../Images/TECHRELlogo.png" alt="TechRel Logo">
+            <h5>TechRel Hostel</h5>
+        </div>
+
+        <!-- Role Switch + Forms (IMPORTANT: SAME PARENT) -->
+        <div class="login-content">
+
+            <!-- Role Switch -->
+            <div class="role-switch">
+                <input type="radio" name="role" id="admin" checked>
+                <input type="radio" name="role" id="student">
+
+                <label for="admin" class="role-btn">
+                    <i class="bi bi-shield-lock"></i> Admin
+                </label>
+
+                <label for="student" class="role-btn">
+                    <i class="bi bi-person-circle"></i> Student
+                </label>
+
+                <div class="slider"></div>
+            </div>
+
+            <!-- Admin Login -->
+            <div class="form-container admin-form">
+                <h6>Admin Login</h6>
+                <p class="sub-text">Authorized personnel only</p>
+
+                <label class="form-label">Admin ID / Email</label>
+                <input id="adminUsername" type="text" class="form-control" placeholder="Enter Admin ID or Email">
+
+                <label class="form-label">Password</label>
+           <input id="adminPassword" type="password" class="form-control" placeholder="Enter Password">
+
+                <button id="adminLoginBtn" class="btn btn-primary w-100 mt-3">
+                    Login as Admin
+                </button>
+            </div>
+
+            <!-- Student Login -->
+            <div class="form-container student-form">
+                <h6>Student Login</h6>
+                <p class="sub-text">Access your hostel details</p>
+
+                <label class="form-label">PRN Number / Email</label>
+                <input id="studentUsername" type="text" class="form-control" placeholder="Enter PRN or Email">
+
+
+                <label class="form-label">Password</label>
+             <input id="studentPassword" type="password" class="form-control" placeholder="Enter Password">
+
+                <button id="studentLoginBtn" class="btn btn-success w-100 mt-3">
+                    Login as Student
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Alerts (hidden by default) -->
+        <div class="alert alert-success mt-3 d-none">
+            Login successful
+        </div>
+
+        <div class="alert alert-danger mt-3 d-none">
+            Invalid credentials
+        </div>
+
+    </div>
+
+</div>
+<script src="LoginPage.js"></script>
+</body>
+</html>

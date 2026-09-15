@@ -1,0 +1,103 @@
+/* ===== Page Background ===== */
+body{
+    background:#eef3fb;
+    font-family:Segoe UI,sans-serif;
+}
+
+/* Title */
+h3{
+    color:#1e3a8a;
+    font-weight:600;
+}
+
+/* ===== Card Box ===== */
+.box{
+    background:#fff;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Labels */
+label,p{
+    color:#475569;
+    font-size:14px;
+    margin-bottom:4px;
+}
+
+/* Room Detail Numbers */
+#roomLabel,#totalLabel,#dateLabel{
+    color:#111827;
+    font-weight:600;
+}
+
+/* Inputs */
+.form-control{
+    border-radius:8px;
+    border:1px solid #c7d2fe;
+}
+
+.form-control:focus{
+    box-shadow:0 0 0 .15rem rgba(99,102,241,.25);
+    border-color:#6366f1;
+}
+
+/* Buttons */
+.btn-primary{
+    background:#4f46e5;
+    border:none;
+    border-radius:8px;
+}
+
+.btn-primary:hover{
+    background:#4338ca;
+}
+
+.btn-success{
+    border-radius:8px;
+    padding:10px 24px;
+}
+
+/* ===== Table ===== */
+.table thead th{
+    background:#e0e7ff;
+    color:#1e3a8a;
+}
+
+.table td{
+    vertical-align:middle;
+    padding:12px;
+}
+
+/* Hover row */
+.table tbody tr:hover{
+    background:#f1f5ff;
+}
+
+/* ===== Attendance Badge ===== */
+.badge{
+    padding:7px 16px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.bg-success{
+    background:#22c55e!important;
+}
+
+.bg-danger{
+    background:#ef4444!important;
+}
+
+/* ===== Success Message ===== */
+#attendanceSuccess{
+    text-align:center;
+    font-weight:600;
+}
+
+/* ===== Mobile ===== */
+@media(max-width:768px){
+    .box{
+        margin-bottom:15px;
+    }
+}

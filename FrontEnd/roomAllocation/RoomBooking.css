@@ -1,0 +1,146 @@
+body{
+font-family:"Segoe UI",Arial;
+background:linear-gradient(135deg,#eef2f7,#f8fafc);
+padding:40px;
+text-align:center;
+}
+
+/* ROOM TITLE */
+#roomTitle{
+font-size:30px;
+font-weight:600;
+margin-bottom:10px;
+color:#111827;
+}
+
+/* LEGEND */
+.bed-legend{
+display:flex;
+justify-content:center;
+gap:30px;
+margin:10px 0 20px;
+}
+
+.bed-legend span{
+background:white;
+padding:6px 14px;
+border-radius:20px;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+font-weight:500;
+}
+
+/* LEGEND BOX */
+.legend-box{
+width:16px;
+height:16px;
+display:inline-block;
+border-radius:4px;
+margin-right:6px;
+vertical-align:middle;
+}
+
+/* SELECT BED TEXT */
+.select-bed{
+margin-bottom:25px;
+font-size:18px;
+font-weight:600;
+color:#374151;
+}
+
+/* BED CONTAINER */
+#beds{
+display:flex;
+justify-content:center;
+gap:25px;
+margin-bottom:40px;
+}
+
+/* BED STYLE */
+.bed{
+width:55px;
+height:55px;
+border-radius:10px;
+cursor:pointer;
+box-shadow:0 6px 15px rgba(0,0,0,.15);
+transition:.25s;
+}
+
+.bed:hover{
+transform:scale(1.1);
+}
+
+/* COLORS */
+.green{background:#22c55e;}
+.red{background:#ef4444;}
+
+/* MODAL BACKGROUND */
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.45);
+}
+
+/* MODAL BOX */
+.box{
+background:white;
+width:340px;
+margin:140px auto;
+padding:25px;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+text-align:left;
+animation:pop .3s ease;
+}
+
+@keyframes pop{
+from{transform:scale(.8);opacity:0}
+to{transform:scale(1);opacity:1}
+}
+
+/* INPUT FIELDS */
+.box input{
+width:100%;
+padding:10px;
+border-radius:8px;
+border:1px solid #d1d5db;
+margin-top:6px;
+outline:none;
+}
+
+.box input:focus{
+border-color:#2563eb;
+box-shadow:0 0 0 3px rgba(37,99,235,.2);
+}
+
+/* BUTTONS */
+.box button{
+width:100%;
+padding:10px;
+margin-top:12px;
+border:none;
+border-radius:8px;
+font-weight:600;
+cursor:pointer;
+}
+
+/* ASSIGN BUTTON */
+.box button:first-of-type{
+background:linear-gradient(135deg,#16a34a,#22c55e);
+color:white;
+}
+
+/* CANCEL BUTTON */
+.box button:last-of-type{
+background:#e5e7eb;
+margin-top:8px;
+color:#374151;
+}
+
+/* BUTTON HOVER */
+.box button:hover{
+opacity:.9;
+}

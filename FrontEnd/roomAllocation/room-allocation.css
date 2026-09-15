@@ -1,0 +1,70 @@
+body{
+font-family:"Segoe UI",Arial;
+background:linear-gradient(135deg,#e0e7ff,#f8fafc);
+min-height:100vh;
+padding:60px;
+text-align:left;
+}
+
+/* PAGE TITLE */
+h2{
+font-size:32px;
+font-weight:600;
+margin-bottom:50px;
+color:#111827;
+letter-spacing:1px;
+}
+
+/* FLOOR CARDS CONTAINER */
+.floors{
+display:flex;
+justify-content:center;
+gap:40px;
+}
+
+/* FLOOR CARD */
+.floor-card{
+width:260px;
+height:180px;
+background:rgba(255,255,255,.9);
+border-radius:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+font-weight:600;
+color:#1f2937;
+cursor:pointer;
+box-shadow:0 12px 30px rgba(0,0,0,.15);
+transition:.3s;
+backdrop-filter:blur(10px);
+}
+
+/* HOVER EFFECT */
+.floor-card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 18px 40px rgba(0,0,0,.25);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.floors{
+flex-direction:column;
+align-items:center;
+}
+}
+.room-box{
+width:100px;
+height:80px;
+margin:10px;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+border-radius:10px;
+color:white;
+cursor:pointer;
+}
+
+.green{background:#28a745;}
+.red{background:#dc3545;}
