@@ -69,7 +69,7 @@ if (studentLoginBtn) {
         const email = document.getElementById("studentUsername").value;
         const password = document.getElementById("studentPassword").value;
 
-        fetch("http://localhost:8080/api/students/student/login", {
+        fetch("http://hostel-management-system-gf6l.onrender.com/api/students/student/login", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"

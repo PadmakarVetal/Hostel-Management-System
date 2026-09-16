@@ -1,4 +1,4 @@
-const ATT_API = "http://localhost:8080/api/attendance";
+const ATT_API = "http://hostel-management-system-gf6l.onrender.com/api/attendance";
 
 let attendanceList = [];
 

@@ -1,4 +1,4 @@
-const BASE="http://localhost:8080/api/dashboard";
+const BASE="http://hostel-management-system-gf6l.onrender.com/api/dashboard";
 
 window.onload=loadDashboard;
 

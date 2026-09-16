@@ -1,4 +1,4 @@
-const ROOM_API = "http://localhost:8080/api/rooms";
+const ROOM_API = "http://hostel-management-system-gf6l.onrender.com/api/rooms";
 
 // Read floor from URL
 const params = new URLSearchParams(window.location.search);

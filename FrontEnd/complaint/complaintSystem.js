@@ -1,4 +1,4 @@
-const BASE_URL="http://localhost:8080/api/complaints";
+const BASE_URL="http://hostel-management-system-gf6l.onrender.com/api/complaints";
 
 window.onload=loadComplaints;
 

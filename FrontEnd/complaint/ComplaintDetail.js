@@ -1,4 +1,4 @@
-const BASE_URL="http://localhost:8080/api/complaints";
+const BASE_URL="http://hostel-management-system-gf6l.onrender.com/api/complaints";
 const id = localStorage.getItem("cid");
 
 window.onload = load;
@@ -41,7 +41,7 @@ function update(){
 const status = document.getElementById("statusSelect").value;
 const remarks = document.getElementById("remarks").value;
 
-fetch("http://localhost:8080/api/complaints/" + id, {
+fetch("http://hostel-management-system-gf6l.onrender.com/api/complaints/" + id, {
     method: "PUT",
     headers: {
         "Content-Type": "application/json"

@@ -1,5 +1,5 @@
-const ROOM_API = "http://localhost:8080/api/rooms";
-const STUDENT_API = "http://localhost:8080/api/students";
+const ROOM_API = "http://hostel-management-system-gf6l.onrender.com/api/rooms";
+const STUDENT_API = "http://hostel-management-system-gf6l.onrender.com/api/students";
 
 let selectedBed = null;
 

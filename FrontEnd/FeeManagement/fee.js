@@ -1,4 +1,4 @@
-const FEE_API = "http://localhost:8080/api/fees";
+const FEE_API = "http://hostel-management-system-gf6l.onrender.com/api/fees";
 
 let currentReceipt = null;
 
@@ -114,7 +114,7 @@ fetch(`${FEE_API}/pay/prn/${prn}?amount=${amount}`,{
         formData.append("file", pdfBlob, "Receipt.pdf");
         formData.append("email", email);
 
-        fetch("http://localhost:8080/api/fees/sendReceipt", {
+        fetch("http://hostel-management-system-gf6l.onrender.com/api/fees/sendReceipt", {
             method: "POST",
             body: formData
         })

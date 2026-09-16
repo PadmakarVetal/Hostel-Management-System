@@ -1,7 +1,7 @@
 
 
 
-const API_URL = "http://localhost:8080/api/students";
+const API_URL = "http://hostel-management-system-gf6l.onrender.com/api/students";
 
 let otpVerified = false;
 
@@ -14,7 +14,7 @@ window.sendOtp = function(){
 
 const email = form.elements["email"].value;
 
-fetch(`http://localhost:8080/api/students/sendMail?email=${email}`,{
+fetch(`http://hostel-management-system-gf6l.onrender.com/api/students/sendMail?email=${email}`,{
 method:"POST"
 })
 .then(r=>r.text())

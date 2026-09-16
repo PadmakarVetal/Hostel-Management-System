@@ -1,4 +1,4 @@
-const FEE_API = "http://localhost:8080/api/fees";
+const FEE_API = "http://hostel-management-system-gf6l.onrender.com/api/fees";
 
 window.onload = loadDueStudents;
 

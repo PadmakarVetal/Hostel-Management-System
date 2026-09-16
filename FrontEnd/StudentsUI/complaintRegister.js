@@ -26,7 +26,7 @@ if(!type || !desc){
     return;
 }
 
-fetch("http://localhost:8080/api/complaints", {
+fetch("http://hostel-management-system-gf6l.onrender.com/api/complaints", {
 method:"POST",
 headers:{
 "Content-Type":"application/json"
@@ -57,7 +57,7 @@ function loadMyComplaints(){
 
 const student = JSON.parse(localStorage.getItem("loggedStudent"));
 
-fetch("http://localhost:8080/api/complaints/student/" + student.prnNumber)
+fetch("http://hostel-management-system-gf6l.onrender.com/api/complaints/student/" + student.prnNumber)
 .then(res => res.json())
 .then(data => {
 
@@ -92,7 +92,7 @@ function update(){
 const status = document.getElementById("statusSelect").value;
 const remarks = document.getElementById("remarks").value;
 
-fetch("http://localhost:8080/api/complaints/" + id, {
+fetch("http://hostel-management-system-gf6l.onrender.com/api/complaints/" + id, {
 method:"PUT",
 headers:{
 "Content-Type":"application/json"
